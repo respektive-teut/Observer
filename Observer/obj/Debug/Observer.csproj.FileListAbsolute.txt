@@ -1,0 +1,10 @@
+D:\колледж\КПЗ\Observer\Observer\Observer\bin\Debug\Observer.exe.config
+D:\колледж\КПЗ\Observer\Observer\Observer\bin\Debug\Observer.exe
+D:\колледж\КПЗ\Observer\Observer\Observer\bin\Debug\Observer.pdb
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.csproj.AssemblyReference.cache
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.Form1.resources
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.Properties.Resources.resources
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.csproj.GenerateResource.cache
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.csproj.CoreCompileInputs.cache
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.exe
+D:\колледж\КПЗ\Observer\Observer\Observer\obj\Debug\Observer.pdb
